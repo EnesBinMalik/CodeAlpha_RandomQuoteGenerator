@@ -1,0 +1,18 @@
+# İşletim sistemi ve düzenleyici dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Node araçları (proje bağımlılık gerektirmez)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Yerel ortam ve geçici dosyalar
+.env
+.env.local
+*.log
+*.tmp
