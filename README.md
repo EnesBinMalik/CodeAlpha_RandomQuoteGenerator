@@ -76,7 +76,7 @@ Aşağıdaki iki görüntü 1600×1000 CSS pikselde, 1.25 cihaz piksel oranıyla
 ### Tekrar etmeyen rastgele akış
 
 - **Torba modeli:** Havuzdaki tüm kimlikler Fisher–Yates ile karıştırılır ve sırayla tüketilir; aynı söz, deste bitmeden tekrar gelmez.
-- **Ardışık tekrar koruması:** Yeni deste kurulurken bir önceki söz adaylardan çıkarılır; "Yeni söz" iki kez üst üste aynı alıntıyı getirmez.
+- **Ardışık tekrar koruması:** Yeni deste kurulurken ekrandaki söz destenin sonuna taşınır; böylece "Yeni söz" iki kez üst üste aynı alıntıyı getirmez.
 - **Deste tamamlandığında** kısa bir bildirim gösterilir ve arşiv yeniden karıştırılır.
 - **Geçmiş:** `←` düğmesi veya `ArrowLeft`, ziyaret edilen sözler arasında geri gider.
 
